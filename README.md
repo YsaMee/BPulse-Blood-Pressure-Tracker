@@ -2,6 +2,8 @@
 
 BPulse is a Flask web application for recording and reviewing blood pressure readings. It includes patient profiles, trend charts, medication tracking, monthly summaries, report exports, and an optional AI health-advice experience.
 
+**Made By:** Yma Khaliya Basio & Jahna Raya AA. Royo
+
 ## Features
 
 - Record systolic and diastolic blood pressure, pulse, date, time, and notes.
